@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.hyperhumans.lightpod</string>
+	<key>CFBundleName</key>
+	<string>LightPod</string>
+	<key>CFBundleDisplayName</key>
+	<string>LightPod</string>
+	<key>CFBundleExecutable</key>
+	<string>LightPod</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.3</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>27.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>LightPod transcribes what you say on a call, on this Mac only.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>LightPod transcribes your guest from the Mac's own audio output, on this Mac only.</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>LightPod records only the Mac's audio output (your guest) to transcribe it, on this Mac only. No picture is kept.</string>
+</dict>
+</plist>
